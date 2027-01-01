@@ -1,0 +1,6 @@
+id=bw-allow
+name=bw-allow
+version=2.0.0
+versionCode=200
+author=gfuzan
+description=事件驱动版（netlink + xtables 锁 inotify）：仅绕过 bw_white_box 白名单拒绝，对 apn2 当前接口全 UID 放行
